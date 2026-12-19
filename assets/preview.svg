@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="390" viewBox="0 0 840 390">
+  <rect width="840" height="390" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="22" r="6" fill="#27c93f"/>
+  <text x="420" y="27" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">galejump --demo  (60Hz deterministic rollback)</text>
+  <line x1="0" y1="40" x2="840" y2="40" stroke="#30363d" stroke-width="1"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15">
+    <text x="24" y="68" fill="#f0f6fc" font-weight="bold">GaleJump</text>
+    <text x="108" y="68" fill="#8b949e">| Skyline Sprint | PLAY | Frame: 124 | Coins: 3 | Deaths: 0</text>
+    <text x="24" y="92" fill="#58a6ff">Coyote: 115ms</text>
+    <text x="160" y="92" fill="#8b949e">|</text>
+    <text x="178" y="92" fill="#79c0ff">JBuf: 0ms</text>
+    <text x="275" y="92" fill="#8b949e">|</text>
+    <text x="293" y="92" fill="#3fb950">Dash: READY</text>
+    <text x="405" y="92" fill="#8b949e">| RTT: 24ms | Rollbacks: 3</text>
+    <text x="24" y="118" fill="#6e7681">+----------------------------------------+</text>
+    <text x="24" y="138" fill="#6e7681">|</text><text x="380" y="138" fill="#e3b341">o</text><text x="420" y="138" fill="#d2a8ff" font-weight="bold">G</text><text x="464" y="138" fill="#6e7681">|</text>
+    <text x="24" y="158" fill="#6e7681">|</text><text x="380" y="158" fill="#3fb950">#####</text><text x="464" y="158" fill="#6e7681">|</text>
+    <text x="24" y="178" fill="#6e7681">|</text><text x="310" y="178" fill="#e3b341">o</text><text x="464" y="178" fill="#6e7681">|</text>
+    <text x="24" y="198" fill="#6e7681">|</text><text x="285" y="198" fill="#3fb950">####</text><text x="464" y="198" fill="#6e7681">|</text>
+    <text x="24" y="218" fill="#6e7681">|</text><text x="210" y="218" fill="#d2a8ff">&amp;</text><text x="240" y="218" fill="#56d4dd" font-weight="bold">@</text><text x="268" y="218" fill="#58a6ff" font-weight="bold">C</text><text x="464" y="218" fill="#6e7681">|</text>
+    <text x="24" y="238" fill="#6e7681">|</text><text x="195" y="238" fill="#3fb950">######</text><text x="464" y="238" fill="#6e7681">|</text>
+    <text x="24" y="258" fill="#6e7681">|</text><text x="120" y="258" fill="#3fb950">#####</text><text x="464" y="258" fill="#6e7681">|</text>
+    <text x="24" y="278" fill="#6e7681">|</text><text x="54" y="278" fill="#39c5cf">P</text><text x="95" y="278" fill="#e3b341">o</text><text x="464" y="278" fill="#6e7681">|</text>
+    <text x="24" y="298" fill="#6e7681">|</text><text x="34" y="298" fill="#3fb950">######</text><text x="115" y="298" fill="#d29922" font-weight="bold">S</text><text x="150" y="298" fill="#ff7b72" font-weight="bold">^^^</text><text x="215" y="298" fill="#3fb950">###</text><text x="275" y="298" fill="#ff7b72" font-weight="bold">^^^</text><text x="345" y="298" fill="#d29922" font-weight="bold">S</text><text x="464" y="298" fill="#6e7681">|</text>
+    <text x="24" y="318" fill="#6e7681">|</text><text x="34" y="318" fill="#3fb950">########################################</text><text x="464" y="318" fill="#6e7681">|</text>
+    <text x="24" y="338" fill="#6e7681">+----------------------------------------+</text>
+    <text x="24" y="366" fill="#8b949e" font-size="13">Controls: a/d move, w/space jump, k dash, e editor, ? help, q quit</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+# Haskell / Cabal build artifacts
+dist-newstyle/
+dist/
+cabal.project.local
+cabal.project.local~
+.ghc.environment.*
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+*.prof
+*.tix
+*.hpc
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Runtime / Local state
+*.log
+galejump-state.json
+replays/

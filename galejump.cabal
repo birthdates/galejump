@@ -1,0 +1,60 @@
+cabal-version:      3.0
+name:               galejump
+version:            0.1.0.0
+synopsis:           Precision 2D platformer with coyote-time physics, level editor, and rollback networking
+description:        GaleJump is a deterministic 2D precision platformer written in Haskell featuring
+                    tight coyote-time and jump-buffer physics, wall-slides and dashes, an integrated
+                    undo/redo level editor, custom JSON-like level persistence, and a real-time
+                    rollback/ghost-sync multiplayer engine.
+license:            GPL-3.0-only
+license-file:       LICENSE
+author:             birthdates
+maintainer:         birthdates
+category:           Game
+build-type:         Simple
+extra-doc-files:    README.md
+
+common warnings
+    ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns
+
+library
+    import:           warnings
+    exposed-modules:
+        GaleJump.Types
+        GaleJump.Level
+        GaleJump.Physics
+        GaleJump.Editor
+        GaleJump.Net
+        GaleJump.Render
+    hs-source-dirs:   src
+    build-depends:
+        base >= 4.16 && < 5,
+        containers >= 0.6,
+        directory >= 1.3,
+        filepath >= 1.4,
+        time >= 1.11
+    default-language: Haskell2010
+
+executable galejump
+    import:           warnings
+    main-is:          Main.hs
+    hs-source-dirs:   app
+    build-depends:
+        base >= 4.16 && < 5,
+        containers >= 0.6,
+        directory >= 1.3,
+        filepath >= 1.4,
+        time >= 1.11,
+        galejump
+    default-language: Haskell2010
+
+test-suite galejump-test
+    import:           warnings
+    type:             exitcode-stdio-1.0
+    main-is:          Spec.hs
+    hs-source-dirs:   test
+    build-depends:
+        base >= 4.16 && < 5,
+        containers >= 0.6,
+        galejump
+    default-language: Haskell2010
